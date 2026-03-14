@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap');
+
+:root {
+  /* Don Papa palette */
+  --bp-bg: #e7d4a0; /* Cream background */
+  --bp-paper: #e7d4a0;
+  --bg-dark: #f0ead6; /* Very light warm beige/gray */
+  
+  --wall: rgba(30, 20, 15, 0.25);
+  --wall-fill: rgba(30, 20, 15, 0.02);
+  
+  --zone-text: rgba(30, 20, 15, 0.4);
+  --gold: #B8860B;
+  --gold-dim: rgba(184, 134, 11, 0.4);
+
+  --table-vip: #856734;
+  --table-wood: #8B5E3C;
+  
+  --stool-cream: #8B5E3C;
+  --stool-cream2: #4A2E10;
+
+  --shadow-table: 0 4px 16px rgba(0, 0, 0, 0.15), 0 2px 4px rgba(0, 0, 0, 0.1);
+  --glow-stool: 0 0 14px rgba(212, 168, 67, 0.2);
+  
+  --text-ui: #1A120F;
+  --text-dim: #5D5653;
+
+  /* Required State Variables */
+  --disponible: #8BC34A;
+  --ocupada: #FF5252;
+  --reservada: #FFB300; /* Added reserved just in case */
+
+  /* Blueprint Grid Pattern */
+  --grid-line: rgba(139, 94, 60, 0.05); /* Subtle brown lines */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-ui);
+  min-height: 100vh;
+  padding-bottom: 80px; /* Space for fixed stats bar */
+}
+
+h1, h2, h3, h4, h5, h6, .playfair {
+  font-family: 'Playfair Display', serif;
+}
